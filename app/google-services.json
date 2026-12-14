@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551323815066",
+    "project_id": "cafeteria-yoav",
+    "storage_bucket": "cafeteria-yoav.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551323815066:android:f5fab482170433a1e06323",
+        "android_client_info": {
+          "package_name": "com.example.cafeteria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXk199lxIzp-enzf2mgSDUwP1bZwwQsB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
