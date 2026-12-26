@@ -15,27 +15,33 @@
         android:textSize="28sp" />
 
     <EditText
-        android:id="@+id/etTitle"
+        android:id="@+id/etItem"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="משימה"
+        android:hint="מוצר"
         android:inputType="text" />
 
     <EditText
-        android:id="@+id/etCategory"
+        android:id="@+id/etExtra"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="קטגוריה"
+        android:hint="תוספות"
         android:inputType="text" />
 
     <EditText
         android:id="@+id/etMinutes"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="כמה דקות"
+        android:hint="זמן הכנה בדק"
         android:inputType="number"
         android:maxLength="4" />
-
+    <EditText
+        android:id="@+id/etCost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="מחיר"
+        android:inputType="number"
+        android:maxLength="4"/>
     <Button
         android:id="@+id/btnAdd"
         android:layout_width="match_parent"
@@ -49,7 +55,7 @@
         android:gravity="center" />
 
     <ListView
-        android:id="@+id/lvTodos"
+        android:id="@+id/lvProducts"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1" />
@@ -60,4 +66,29 @@
         android:layout_height="wrap_content"
         android:text="התנתקות" />
 
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/tvTotalCost"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="מחיר כולל: 0 ₪"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/tvTotalMinutes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="זמן הכנה כולל: 0 דקות"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+    </LinearLayout>
 </LinearLayout>

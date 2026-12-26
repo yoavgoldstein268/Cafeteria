@@ -1,3 +1,4 @@
+
 package com.example.cafeteria;
 
 import android.content.Context;
@@ -9,27 +10,30 @@ import android.widget.TextView;
 
 import java.util.ArrayList;
 
-public class TodoAdapter extends ArrayAdapter<Todo> {
+public class ProductAdapter extends ArrayAdapter<Product> {
 
-    public TodoAdapter(Context context, ArrayList<Todo> todos) {
-        super(context, 0, todos);
+    public ProductAdapter(Context context, ArrayList<Product> products) {
+        super(context, 0, products);
     }
 
     @Override
     public View getView(int position, View convertView, ViewGroup parent) {
         if (convertView == null) {
-            convertView = LayoutInflater.from(getContext()).inflate(R.layout.row_todo, parent, false);
+            convertView = LayoutInflater.from(getContext())
+                    .inflate(R.layout.row_product, parent, false);
         }
 
-        Todo todo = getItem(position);
+        Product product = getItem(position);
 
         TextView tvRowTitle = convertView.findViewById(R.id.tvRowTitle);
         TextView tvRowCategory = convertView.findViewById(R.id.tvRowCategory);
         TextView tvRowMinutes = convertView.findViewById(R.id.tvRowMinutes);
+        TextView tvRowCost = convertView.findViewById(R.id.tvRowCost);
 
-        tvRowTitle.setText(todo.getTitle());
-        tvRowCategory.setText(todo.getCategory());
-        tvRowMinutes.setText(todo.getMinutes() + " דק'");
+        tvRowTitle.setText(product.getItem());
+        tvRowCategory.setText(product.getExtra());
+        tvRowMinutes.setText(product.getMinutes() + " דק'");
+        tvRowCost.setText(product.getCost() + " ₪");
 
         return convertView;
     }
